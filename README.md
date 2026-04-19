@@ -30,4 +30,4 @@ Students preparing for UPSC, JEE, NEET, SSC, CAT, GATE, and board exams. Primari
 - Auth: Firebase
 
 ## 🌐 Website
-[trakko.com](https://trakko.com)
+[trakko.com](trakko-beta.vercel.app)
